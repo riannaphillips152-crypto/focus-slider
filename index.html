@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyperfocus P5 Sketch</title>
+    <!-- Include p5.js library --><script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <!-- Link to CSS file for styling the overlay/sliders --><link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- main P5 canvas will go here --><div id="p5-container"></div>
+
+    <!-- Overlay Text --><div id="overlay-text"></div>
+
+    <!--Control Panel (Fixed position over the canvas) --><div id="controls">
+        <div class="control-group">
+            <label for="dot-count-slider">SLIDE TO FOCUS</label>
+            <!-- Slider to control the number of dots drawn --><input type="range" id="dot-count-slider" min="0" max="200" value="200">
+            <span id="dot-count-value">200</span> <!-- Displays the current number --></div>
+    </div>
+
+    <!-- Include the sketch file --><script src="sketch.js"></script>
+</body>
+</html>
